@@ -1,5 +1,8 @@
 # Durable Objects Starter
 
+> **⚠️ Not part of the Got Messy product — unrelated template.**
+> This repo (`gotmessy/messyy`) is an unmodified Cloudflare Durable Objects starter template that happens to live under the `gotmessy` org. The Got Messy product lives in the canonical monorepo at [`hubbabubba-ai/GotMessy`](https://github.com/hubbabubba-ai/GotMessy). This repo should be **archived or moved out** of the Got Messy set. See [`CONSOLIDATION-NOTICE.md`](CONSOLIDATION-NOTICE.md).
+
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/hello-world-do-template)
 
 <!-- dash-content-start -->
